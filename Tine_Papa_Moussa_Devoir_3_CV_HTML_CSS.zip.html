@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CV - Papa Moussa Tine</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#17abb3;
+    --light:#f1f1f1;
+    --dark:#333;
+    --white:#fff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#dcdcdc;
+    font-family:'Lato',sans-serif;
+    color:var(--dark);
+}
+
+.cv{
+    max-width:1100px;
+    margin:20px auto;
+    background:white;
+}
+
+/* HEADER */
+
+header{
+    background:var(--primary);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:35px;
+}
+
+.photo img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+.infos h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.infos h2{
+    font-size:1.8rem;
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.contact{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+.contact a{
+    color:white;
+    text-decoration:none;
+}
+
+/* MAIN */
+
+main{
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:30%;
+    background:#ededed;
+    padding:40px;
+}
+
+.sidebar section{
+    margin-bottom:40px;
+}
+
+.sidebar h3{
+    color:var(--primary);
+    font-size:2rem;
+    font-weight:300;
+    margin-bottom:20px;
+    border-bottom:1px solid #ccc;
+    padding-bottom:10px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin-bottom:10px;
+}
+
+/* CONTENT */
+
+.content{
+    width:70%;
+    padding:40px;
+}
+
+.content section{
+    margin-bottom:40px;
+}
+
+.content h3{
+    color:var(--primary);
+    font-size:2rem;
+    font-weight:300;
+    margin-bottom:20px;
+    border-bottom:1px solid #ddd;
+    padding-bottom:10px;
+}
+
+.profil p{
+    text-align:justify;
+    line-height:1.7;
+    text-indent:2rem;
+}
+
+/* EXPERIENCE */
+
+.item{
+    margin-bottom:25px;
+}
+
+.item-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:5px;
+}
+
+.item strong{
+    font-size:1.1rem;
+}
+
+.date{
+    color:var(--primary);
+}
+
+/* FOOTER */
+
+footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.socials{
+    margin-bottom:15px;
+}
+
+.socials a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+}
+
+.infos{
+    margin-top:20px;
+}
+
+main{
+    flex-direction:column;
+}
+
+.sidebar,
+.content{
+    width:100%;
+}
+
+.contact{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="cv">
+
+<header>
+
+<div class="photo">
+<img src="assets/images/photo-profil.jpg" alt="Photo de profil">
+</div>
+
+<div class="infos">
+
+<h1>PAPA MOUSSA TINE</h1>
+
+<h2>Développeur Web Junior • BTS SIO</h2>
+
+<div class="contact">
+<a href="mailto:ptine961@gmail.com">✉️ ptine961@gmail.com</a>
+<a href="#">📍 Orléans</a>
+<a href="tel:+33759421096">📞 07 59 42 10 96</a>
+<a href="#">🚗 Permis B</a>
+</div>
+
+</div>
+
+</header>
+
+<main>
+
+<aside class="sidebar">
+
+<section>
+
+<h3>Compétences</h3>
+
+<ul>
+<li>HTML ⭐⭐⭐⭐⭐</li>
+<li>CSS ⭐⭐⭐⭐☆</li>
+<li>JavaScript ⭐⭐⭐☆☆</li>
+<li>Git / GitHub ⭐⭐⭐⭐☆</li>
+<li>Python ⭐⭐⭐☆☆</li>
+</ul>
+
+</section>
+
+<section>
+
+<h3>Langues</h3>
+
+<ul>
+<li>🇫🇷 Français</li>
+<li>🇸🇳 Wolof</li>
+<li>🇬🇧 Anglais</li>
+</ul>
+
+</section>
+
+<section>
+
+<h3>Qualités</h3>
+
+<ul>
+<li>▪ Esprit d'équipe</li>
+<li>▪ Autonomie</li>
+<li>▪ Organisation</li>
+<li>▪ Curiosité</li>
+<li>▪ Adaptabilité</li>
+</ul>
+
+</section>
+
+<section>
+
+<h3>Centres d'intérêt</h3>
+
+<ul>
+<li>⚽ Football</li>
+<li>💻 Développement Web</li>
+<li>🤖 Intelligence Artificielle</li>
+<li>🎮 EA FC 25</li>
+<li>☕ Café Touba</li>
+</ul>
+
+</section>
+
+</aside>
+
+<section class="content">
+
+<section class="profil">
+
+<h3>Profil</h3>
+
+<p>
+Étudiant en BTS Services Informatiques aux Organisations, je souhaite intégrer une entreprise innovante afin de développer mes compétences en développement web, systèmes d'information et support informatique. Motivé, rigoureux et curieux, j'apprécie le travail en équipe et l'apprentissage de nouvelles technologies.
+</p>
+
+</section>
+
+<section>
+
+<h3>Formations</h3>
+
+<div class="item">
+<div class="item-top">
+<strong>BTS Services Informatiques aux Organisations</strong>
+<span class="date">2025 - 2026</span>
+</div>
+<p>Lycée Suzanne Valadon - Limoges</p>
+</div>
+
+<div class="item">
+<div class="item-top">
+<strong>CS SNO - Services Numériques aux Organisations</strong>
+<span class="date">2024 - 2025</span>
+</div>
+<p>Lycée Jean Zay - Orléans</p>
+</div>
+
+<div class="item">
+<div class="item-top">
+<strong>Licence Droit - Histoire</strong>
+<span class="date">2022 - 2024</span>
+</div>
+<p>Université d'Orléans</p>
+</div>
+
+</section>
+
+<section>
+
+<h3>Expériences Professionnelles</h3>
+
+<div class="item">
+<div class="item-top">
+<strong>Chargé de communication web - Ouagawax</strong>
+<span class="date">2024</span>
+</div>
+<p>Gestion des réseaux sociaux, création de contenus digitaux et analyse des performances.</p>
+</div>
+
+<div class="item">
+<div class="item-top">
+<strong>Stagiaire Communication et Services Numériques</strong>
+<span class="date">2024</span>
+</div>
+<p>Création d'affiches numériques, newsletters et sensibilisation à la cybersécurité.</p>
+</div>
+
+<div class="item">
+<div class="item-top">
+<strong>Préparateur de commandes - Deret</strong>
+<span class="date">Saisonnier</span>
+</div>
+<p>Préparation des commandes, gestion des stocks et contrôle qualité.</p>
+</div>
+
+</section>
+
+<section>
+
+<h3>Projets</h3>
+
+<div class="item">
+<strong>Portfolio Personnel</strong>
+<p>
+Portfolio disponible sur :
+<a href="https://ptine961.wixsite.com/baleuz" target="_blank">
+ptine961.wixsite.com/baleuz
+</a>
+</p>
+</div>
+
+<div class="item">
+<strong>CV en ligne responsive</strong>
+<p>Développement d'un CV HTML/CSS responsive inspiré d'une maquette professionnelle.</p>
+</div>
+
+</section>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="socials">
+<a href="#">GitHub</a>
+<a href="#">LinkedIn</a>
+<a href="https://ptine961.wixsite.com/baleuz" target="_blank">Portfolio</a>
+</div>
+
+<p>Dernière mise à jour : Juin 2026</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
